@@ -1,0 +1,295 @@
+League,Season,Team,Rank,Points
+La_liga,2017/2018,Barcelona,1.0,93.0
+La_liga,2017/2018,Atletico Madrid,2.0,79.0
+La_liga,2017/2018,Real Madrid,3.0,76.0
+La_liga,2017/2018,Valencia,4.0,73.0
+La_liga,2017/2018,Villarreal,5.0,61.0
+La_liga,2017/2018,Real Betis,6.0,60.0
+La_liga,2017/2018,Sevilla,7.0,58.0
+La_liga,2017/2018,Getafe,8.0,55.0
+La_liga,2017/2018,Eibar,9.0,51.0
+La_liga,2017/2018,Girona,10.0,51.0
+La_liga,2017/2018,Celta Vigo,13.0,49.0
+La_liga,2017/2018,Espanyol,11.0,49.0
+La_liga,2017/2018,Real Sociedad,12.0,49.0
+La_liga,2017/2018,Alaves,14.0,47.0
+La_liga,2017/2018,Levante,15.0,46.0
+La_liga,2017/2018,Athletic Club,16.0,43.0
+La_liga,2017/2018,Leganes,17.0,43.0
+La_liga,2017/2018,Deportivo La Coruna,18.0,29.0
+La_liga,2017/2018,Las Palmas,19.0,22.0
+La_liga,2017/2018,Malaga,20.0,20.0
+La_liga,2018/2019,Barcelona,1.0,87.0
+La_liga,2018/2019,Atletico Madrid,2.0,76.0
+La_liga,2018/2019,Real Madrid,3.0,68.0
+La_liga,2018/2019,Valencia,4.0,61.0
+La_liga,2018/2019,Sevilla,6.0,59.0
+La_liga,2018/2019,Getafe,5.0,59.0
+La_liga,2018/2019,Espanyol,7.0,53.0
+La_liga,2018/2019,Athletic Club,8.0,53.0
+La_liga,2018/2019,Real Sociedad,9.0,50.0
+La_liga,2018/2019,Alaves,11.0,50.0
+La_liga,2018/2019,Real Betis,10.0,50.0
+La_liga,2018/2019,Eibar,12.0,47.0
+La_liga,2018/2019,Leganes,13.0,45.0
+La_liga,2018/2019,Levante,15.0,44.0
+La_liga,2018/2019,Villarreal,14.0,44.0
+La_liga,2018/2019,Celta Vigo,17.0,41.0
+La_liga,2018/2019,Real Valladolid,16.0,41.0
+La_liga,2018/2019,Girona,18.0,37.0
+La_liga,2018/2019,SD Huesca,19.0,33.0
+La_liga,2018/2019,Rayo Vallecano,20.0,32.0
+La_liga,2019/2020,Real Madrid,1.0,87.0
+La_liga,2019/2020,Barcelona,2.0,82.0
+La_liga,2019/2020,Sevilla,4.0,70.0
+La_liga,2019/2020,Atletico Madrid,3.0,70.0
+La_liga,2019/2020,Villarreal,5.0,60.0
+La_liga,2019/2020,Real Sociedad,6.0,56.0
+La_liga,2019/2020,Granada,7.0,56.0
+La_liga,2019/2020,Getafe,8.0,54.0
+La_liga,2019/2020,Valencia,9.0,53.0
+La_liga,2019/2020,Osasuna,10.0,52.0
+La_liga,2019/2020,Athletic Club,11.0,51.0
+La_liga,2019/2020,Levante,12.0,49.0
+La_liga,2019/2020,Real Valladolid,13.0,42.0
+La_liga,2019/2020,Eibar,14.0,42.0
+La_liga,2019/2020,Real Betis,15.0,41.0
+La_liga,2019/2020,Alaves,16.0,39.0
+La_liga,2019/2020,Celta Vigo,17.0,37.0
+La_liga,2019/2020,Leganes,18.0,36.0
+La_liga,2019/2020,Mallorca,19.0,33.0
+La_liga,2019/2020,Espanyol,20.0,25.0
+EPL,2017/2018,Manchester City,1.0,100.0
+EPL,2017/2018,Manchester United,2.0,81.0
+EPL,2017/2018,Tottenham,3.0,77.0
+EPL,2017/2018,Liverpool,4.0,75.0
+EPL,2017/2018,Chelsea,5.0,70.0
+EPL,2017/2018,Arsenal,6.0,63.0
+EPL,2017/2018,Burnley,7.0,54.0
+EPL,2017/2018,Everton,8.0,49.0
+EPL,2017/2018,Leicester,9.0,47.0
+EPL,2017/2018,Crystal Palace,11.0,44.0
+EPL,2017/2018,Bournemouth,12.0,44.0
+EPL,2017/2018,Newcastle United,10.0,44.0
+EPL,2017/2018,West Ham,13.0,42.0
+EPL,2017/2018,Watford,14.0,41.0
+EPL,2017/2018,Brighton,15.0,40.0
+EPL,2017/2018,Huddersfield,16.0,37.0
+EPL,2017/2018,Southampton,17.0,36.0
+EPL,2017/2018,Stoke,19.0,33.0
+EPL,2017/2018,Swansea,18.0,33.0
+EPL,2017/2018,West Bromwich Albion,20.0,31.0
+EPL,2018/2019,Manchester City,1.0,98.0
+EPL,2018/2019,Liverpool,2.0,97.0
+EPL,2018/2019,Chelsea,3.0,72.0
+EPL,2018/2019,Tottenham,4.0,71.0
+EPL,2018/2019,Arsenal,5.0,70.0
+EPL,2018/2019,Manchester United,6.0,66.0
+EPL,2018/2019,Wolverhampton Wanderers,7.0,57.0
+EPL,2018/2019,Everton,8.0,54.0
+EPL,2018/2019,West Ham,10.0,52.0
+EPL,2018/2019,Leicester,9.0,52.0
+EPL,2018/2019,Watford,11.0,50.0
+EPL,2018/2019,Crystal Palace,12.0,49.0
+EPL,2018/2019,Newcastle United,13.0,45.0
+EPL,2018/2019,Bournemouth,14.0,45.0
+EPL,2018/2019,Burnley,15.0,40.0
+EPL,2018/2019,Southampton,16.0,39.0
+EPL,2018/2019,Brighton,17.0,36.0
+EPL,2018/2019,Cardiff,18.0,34.0
+EPL,2018/2019,Fulham,19.0,26.0
+EPL,2018/2019,Huddersfield,20.0,16.0
+EPL,2019/2020,Liverpool,1.0,99.0
+EPL,2019/2020,Manchester City,2.0,81.0
+EPL,2019/2020,Manchester United,3.0,66.0
+EPL,2019/2020,Chelsea,4.0,66.0
+EPL,2019/2020,Leicester,5.0,62.0
+EPL,2019/2020,Tottenham,6.0,59.0
+EPL,2019/2020,Wolverhampton Wanderers,7.0,59.0
+EPL,2019/2020,Arsenal,8.0,56.0
+EPL,2019/2020,Burnley,10.0,54.0
+EPL,2019/2020,Sheffield United,9.0,54.0
+EPL,2019/2020,Southampton,11.0,52.0
+EPL,2019/2020,Everton,12.0,49.0
+EPL,2019/2020,Newcastle United,13.0,44.0
+EPL,2019/2020,Crystal Palace,14.0,43.0
+EPL,2019/2020,Brighton,15.0,41.0
+EPL,2019/2020,West Ham,16.0,39.0
+EPL,2019/2020,Aston Villa,17.0,35.0
+EPL,2019/2020,Watford,19.0,34.0
+EPL,2019/2020,Bournemouth,18.0,34.0
+EPL,2019/2020,Norwich,20.0,21.0
+Bundesliga,2017/2018,Bayern Munich,1.0,84.0
+Bundesliga,2017/2018,Schalke 04,2.0,63.0
+Bundesliga,2017/2018,Bayer Leverkusen,5.0,55.0
+Bundesliga,2017/2018,Hoffenheim,3.0,55.0
+Bundesliga,2017/2018,Borussia Dortmund,4.0,55.0
+Bundesliga,2017/2018,RasenBallsport Leipzig,6.0,53.0
+Bundesliga,2017/2018,VfB Stuttgart,7.0,51.0
+Bundesliga,2017/2018,Eintracht Frankfurt,8.0,49.0
+Bundesliga,2017/2018,Borussia M.Gladbach,9.0,47.0
+Bundesliga,2017/2018,Hertha Berlin,10.0,43.0
+Bundesliga,2017/2018,Werder Bremen,11.0,42.0
+Bundesliga,2017/2018,Augsburg,12.0,41.0
+Bundesliga,2017/2018,Hannover 96,13.0,39.0
+Bundesliga,2017/2018,Mainz 05,14.0,36.0
+Bundesliga,2017/2018,Freiburg,15.0,36.0
+Bundesliga,2017/2018,Wolfsburg,16.0,33.0
+Bundesliga,2017/2018,Hamburger SV,17.0,31.0
+Bundesliga,2017/2018,FC Cologne,18.0,22.0
+Bundesliga,2018/2019,Bayern Munich,1.0,78.0
+Bundesliga,2018/2019,Borussia Dortmund,2.0,76.0
+Bundesliga,2018/2019,RasenBallsport Leipzig,3.0,66.0
+Bundesliga,2018/2019,Bayer Leverkusen,4.0,58.0
+Bundesliga,2018/2019,Borussia M.Gladbach,5.0,55.0
+Bundesliga,2018/2019,Wolfsburg,6.0,55.0
+Bundesliga,2018/2019,Eintracht Frankfurt,7.0,54.0
+Bundesliga,2018/2019,Werder Bremen,8.0,53.0
+Bundesliga,2018/2019,Hoffenheim,9.0,51.0
+Bundesliga,2018/2019,Fortuna Duesseldorf,10.0,44.0
+Bundesliga,2018/2019,Hertha Berlin,11.0,43.0
+Bundesliga,2018/2019,Mainz 05,12.0,43.0
+Bundesliga,2018/2019,Freiburg,13.0,36.0
+Bundesliga,2018/2019,Schalke 04,14.0,33.0
+Bundesliga,2018/2019,Augsburg,15.0,32.0
+Bundesliga,2018/2019,VfB Stuttgart,16.0,28.0
+Bundesliga,2018/2019,Hannover 96,17.0,21.0
+Bundesliga,2018/2019,Nuernberg,18.0,19.0
+Bundesliga,2019/2020,Bayern Munich,1.0,82.0
+Bundesliga,2019/2020,Borussia Dortmund,2.0,69.0
+Bundesliga,2019/2020,RasenBallsport Leipzig,3.0,66.0
+Bundesliga,2019/2020,Borussia M.Gladbach,4.0,65.0
+Bundesliga,2019/2020,Bayer Leverkusen,5.0,63.0
+Bundesliga,2019/2020,Hoffenheim,6.0,52.0
+Bundesliga,2019/2020,Wolfsburg,7.0,49.0
+Bundesliga,2019/2020,Freiburg,8.0,48.0
+Bundesliga,2019/2020,Eintracht Frankfurt,9.0,45.0
+Bundesliga,2019/2020,Hertha Berlin,10.0,41.0
+Bundesliga,2019/2020,Union Berlin,11.0,41.0
+Bundesliga,2019/2020,Schalke 04,12.0,39.0
+Bundesliga,2019/2020,Mainz 05,13.0,37.0
+Bundesliga,2019/2020,Augsburg,15.0,36.0
+Bundesliga,2019/2020,FC Cologne,14.0,36.0
+Bundesliga,2019/2020,Werder Bremen,16.0,31.0
+Bundesliga,2019/2020,Fortuna Duesseldorf,17.0,30.0
+Bundesliga,2019/2020,Paderborn,18.0,20.0
+Serie_A,2017/2018,Juventus,1.0,95.0
+Serie_A,2017/2018,Napoli,2.0,91.0
+Serie_A,2017/2018,Roma,3.0,77.0
+Serie_A,2017/2018,Inter,4.0,72.0
+Serie_A,2017/2018,Lazio,5.0,72.0
+Serie_A,2017/2018,AC Milan,6.0,64.0
+Serie_A,2017/2018,Atalanta,7.0,60.0
+Serie_A,2017/2018,Fiorentina,8.0,57.0
+Serie_A,2017/2018,Sampdoria,10.0,54.0
+Serie_A,2017/2018,Torino,9.0,54.0
+Serie_A,2017/2018,Sassuolo,11.0,43.0
+Serie_A,2017/2018,Genoa,12.0,41.0
+Serie_A,2017/2018,Udinese,14.0,40.0
+Serie_A,2017/2018,Chievo,13.0,40.0
+Serie_A,2017/2018,Bologna,15.0,39.0
+Serie_A,2017/2018,Cagliari,16.0,39.0
+Serie_A,2017/2018,SPAL 2013,17.0,38.0
+Serie_A,2017/2018,Crotone,18.0,35.0
+Serie_A,2017/2018,Verona,19.0,25.0
+Serie_A,2017/2018,Benevento,20.0,21.0
+Serie_A,2018/2019,Juventus,1.0,90.0
+Serie_A,2018/2019,Napoli,2.0,79.0
+Serie_A,2018/2019,Atalanta,3.0,69.0
+Serie_A,2018/2019,Inter,4.0,69.0
+Serie_A,2018/2019,AC Milan,5.0,68.0
+Serie_A,2018/2019,Roma,6.0,66.0
+Serie_A,2018/2019,Torino,7.0,63.0
+Serie_A,2018/2019,Lazio,8.0,59.0
+Serie_A,2018/2019,Sampdoria,9.0,53.0
+Serie_A,2018/2019,Bologna,10.0,44.0
+Serie_A,2018/2019,Sassuolo,11.0,43.0
+Serie_A,2018/2019,Udinese,12.0,43.0
+Serie_A,2018/2019,SPAL 2013,13.0,42.0
+Serie_A,2018/2019,Fiorentina,16.0,41.0
+Serie_A,2018/2019,Cagliari,15.0,41.0
+Serie_A,2018/2019,Parma Calcio 1913,14.0,41.0
+Serie_A,2018/2019,Genoa,17.0,38.0
+Serie_A,2018/2019,Empoli,18.0,38.0
+Serie_A,2018/2019,Frosinone,19.0,25.0
+Serie_A,2018/2019,Chievo,20.0,17.0
+Serie_A,2019/2020,Juventus,1.0,83.0
+Serie_A,2019/2020,Inter,2.0,82.0
+Serie_A,2019/2020,Lazio,4.0,78.0
+Serie_A,2019/2020,Atalanta,3.0,78.0
+Serie_A,2019/2020,Roma,5.0,70.0
+Serie_A,2019/2020,AC Milan,6.0,66.0
+Serie_A,2019/2020,Napoli,7.0,62.0
+Serie_A,2019/2020,Sassuolo,8.0,51.0
+Serie_A,2019/2020,Verona,9.0,49.0
+Serie_A,2019/2020,Fiorentina,10.0,49.0
+Serie_A,2019/2020,Bologna,12.0,47.0
+Serie_A,2019/2020,Parma Calcio 1913,11.0,49.0
+Serie_A,2019/2020,Cagliari,14.0,45.0
+Serie_A,2019/2020,Sampdoria,15.0,42.0
+Serie_A,2019/2020,Udinese,13.0,45.0
+Serie_A,2019/2020,Torino,16.0,40.0
+Serie_A,2019/2020,Genoa,17.0,39.0
+Serie_A,2019/2020,Lecce,18.0,35.0
+Serie_A,2019/2020,Brescia,19.0,25.0
+Serie_A,2019/2020,SPAL 2013,20.0,20.0
+Ligue_1,2017/2018,Paris Saint Germain,1.0,93.0
+Ligue_1,2017/2018,Monaco,2.0,80.0
+Ligue_1,2017/2018,Lyon,3.0,78.0
+Ligue_1,2017/2018,Marseille,4.0,77.0
+Ligue_1,2017/2018,Rennes,5.0,58.0
+Ligue_1,2017/2018,Bordeaux,6.0,55.0
+Ligue_1,2017/2018,Saint-Etienne,7.0,55.0
+Ligue_1,2017/2018,Nice,8.0,54.0
+Ligue_1,2017/2018,Nantes,9.0,52.0
+Ligue_1,2017/2018,Montpellier,10.0,51.0
+Ligue_1,2017/2018,Dijon,11.0,48.0
+Ligue_1,2017/2018,Guingamp,12.0,47.0
+Ligue_1,2017/2018,Amiens,13.0,45.0
+Ligue_1,2017/2018,Angers,14.0,41.0
+Ligue_1,2017/2018,Lille,17.0,38.0
+Ligue_1,2017/2018,Caen,16.0,38.0
+Ligue_1,2017/2018,Strasbourg,15.0,38.0
+Ligue_1,2017/2018,Toulouse,18.0,37.0
+Ligue_1,2017/2018,Troyes,19.0,33.0
+Ligue_1,2017/2018,Metz,20.0,26.0
+Ligue_1,2018/2019,Paris Saint Germain,1.0,91.0
+Ligue_1,2018/2019,Lille,2.0,75.0
+Ligue_1,2018/2019,Lyon,3.0,72.0
+Ligue_1,2018/2019,Saint-Etienne,4.0,66.0
+Ligue_1,2018/2019,Marseille,5.0,61.0
+Ligue_1,2018/2019,Montpellier,6.0,59.0
+Ligue_1,2018/2019,Nice,7.0,56.0
+Ligue_1,2018/2019,Reims,8.0,55.0
+Ligue_1,2018/2019,Nimes,9.0,53.0
+Ligue_1,2018/2019,Rennes,10.0,52.0
+Ligue_1,2018/2019,Strasbourg,11.0,49.0
+Ligue_1,2018/2019,Nantes,12.0,48.0
+Ligue_1,2018/2019,Angers,13.0,46.0
+Ligue_1,2018/2019,Bordeaux,14.0,41.0
+Ligue_1,2018/2019,Toulouse,16.0,38.0
+Ligue_1,2018/2019,Amiens,15.0,38.0
+Ligue_1,2018/2019,Monaco,17.0,36.0
+Ligue_1,2018/2019,Dijon,18.0,34.0
+Ligue_1,2018/2019,Caen,19.0,33.0
+Ligue_1,2018/2019,Guingamp,20.0,27.0
+Ligue_1,2019/2020,Paris Saint Germain,1.0,68.0
+Ligue_1,2019/2020,Marseille,2.0,56.0
+Ligue_1,2019/2020,Rennes,3.0,50.0
+Ligue_1,2019/2020,Lille,4.0,49.0
+Ligue_1,2019/2020,Nice,5.0,41.0
+Ligue_1,2019/2020,Reims,6.0,41.0
+Ligue_1,2019/2020,Montpellier,8.0,40.0
+Ligue_1,2019/2020,Monaco,9.0,40.0
+Ligue_1,2019/2020,Lyon,7.0,40.0
+Ligue_1,2019/2020,Angers,11.0,39.0
+Ligue_1,2019/2020,Strasbourg,10.0,38.0
+Ligue_1,2019/2020,Nantes,13.0,37.0
+Ligue_1,2019/2020,Bordeaux,12.0,37.0
+Ligue_1,2019/2020,Metz,15.0,34.0
+Ligue_1,2019/2020,Brest,14.0,34.0
+Ligue_1,2019/2020,Dijon,16.0,30.0
+Ligue_1,2019/2020,Saint-Etienne,17.0,30.0
+Ligue_1,2019/2020,Nimes,18.0,27.0
+Ligue_1,2019/2020,Amiens,19.0,23.0
+Ligue_1,2019/2020,Toulouse,20.0,13.0
